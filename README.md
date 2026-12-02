@@ -1,0 +1,1 @@
+# gsc2027-game-plans
